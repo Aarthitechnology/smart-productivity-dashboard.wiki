@@ -53,10 +53,10 @@ Users can:
 - Sidebar adapts to screen size  
 - Clean UI across devices  
 
-🔐 Authentication
+## 🔐 Authentication
 
-User Registration
-User Login
-User Logout
-Protected Dashboard Access
-Persistent Sessions
+- User Registration
+- User Login
+- User Logout
+- Protected Dashboard Access
+- Persistent Sessions
