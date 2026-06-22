@@ -1,65 +1,80 @@
 # 🚀 Smart Productivity Dashboard
 
-Welcome to the documentation of the **Smart Productivity Dashboard**.
+Welcome to the official documentation of the Smart Productivity Dashboard.
 
-This project is a web-based application designed to help users manage daily tasks and track habits efficiently with a clean and modern interface.
+Smart Productivity Dashboard is a cloud-powered productivity management application that helps users manage tasks, build habits, and analyze productivity through interactive dashboards.
+
+The application uses Firebase Authentication for secure login and Firebase Firestore for cloud-based data storage, allowing users to access their data across sessions and devices.
 
 ---
 
 ## 🎯 Objective
 
-The main goal of this project is to:
+The primary goals of this project are:
 
-- Improve daily productivity  
-- Organize tasks using priorities  
-- Track habits with streak logic  
-- Provide insights using charts  
-- Build a real-world frontend application  
+* Improve daily productivity
+* Organize tasks using priority levels
+* Track habits with streak logic
+* Visualize productivity using charts
+* Implement secure user authentication
+* Store user data in the cloud
+* Build a real-world portfolio-ready application
 
 ---
 
 ## ✨ Key Features
 
-- 📋 Task Management (Add / Edit / Delete)  
-- 🔍 Filtering & Sorting  
-- 📊 Analytics Dashboard  
-- 🌙 Dark / Light Mode  
-- 🔁 Habit Tracker with streak system  
-- 📱 Fully Responsive UI  
+### 🔐 Authentication
+
+* User Registration
+* User Login
+* User Logout
+* Session Persistence
+
+### 📋 Task Management
+
+* Add Tasks
+* Edit Tasks
+* Delete Tasks
+* Mark Tasks as Completed
+* Due Date Tracking
+* Priority Management
+
+### 🔁 Habit Tracking
+
+* Add Habits
+* Edit Habits
+* Delete Habits
+* Habit Completion
+* Streak Tracking
+
+### 📊 Analytics Dashboard
+
+* Completed vs Pending Tasks
+* Priority Distribution
+* Interactive Charts
+
+### 🌙 Theme Support
+
+* Light Mode
+* Dark Mode
+
+### 📱 Responsive Design
+
+* Mobile
+* Tablet
+* Desktop
 
 ---
 
 ## 🌐 Live Demo
 
-👉 https://aarthitechnology.github.io/smart-productivity-dashboard/
-
----
-
-## 📂 Sections
-
-- 📋 **Tasks** → Manage daily tasks  
-- 🔁 **Habits** → Track habits and streaks  
-- 📊 **Stats** → View analytics  
-
----
-
-## 🛠 Tech Stack
-
-- HTML5  
-- CSS3 (Flexbox + Grid)  
-- JavaScript (ES6 Modules)  
-- Chart.js  
-- LocalStorage  
+https://aarthitechnology.github.io/smart-productivity-dashboard/
 
 ---
 
 ## 👩‍💻 Author
 
-**Aarthi**  
-B.E Computer Science  
+Aarthi S
 
----
-
-## ⭐ Note
-
-This project is built as a **portfolio and placement-ready project** showcasing frontend development, UI/UX design, and modular coding.
+B.E Computer Science Engineering
