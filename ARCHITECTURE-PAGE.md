@@ -1,87 +1,119 @@
 # 🏗 Architecture
 
-The Smart Productivity Dashboard follows a **modular architecture** using JavaScript ES6 modules.
+The Smart Productivity Dashboard follows a modular architecture using JavaScript ES6 Modules and Firebase services.
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 smart-productivity-dashboard/
-│── index.html
+│
+├── index.html
+├── Login.html
+├── Signup.html
 │
 ├── CSS/
 │   └── Style.css
 │
 ├── JS/
+│   ├── Firebase.js
+│   ├── Login.js
+│   ├── Signup.js
 │   ├── Main.js
 │   ├── UI.js
 │   ├── Tasks.js
-│   ├── Stats.js
-│   └── Habit.js
+│   ├── Habit.js
+│   └── Stats.js
 ```
 
 ---
 
 ## 🔹 Module Responsibilities
 
+### Firebase.js
+
+* Firebase configuration
+* Authentication initialization
+* Firestore initialization
+
+### Login.js
+
+* User Login
+* Authentication state management
+
+### Signup.js
+
+* User Registration
+
 ### Main.js
-- Handles user interactions  
-- Navigation between sections  
-- Theme toggle  
-- Event listeners  
 
----
-
-### UI.js
-- Renders tasks and habits  
-- Updates UI dynamically  
-- Handles filtering display  
-
----
+* Navigation
+* Theme Management
+* Event Handling
 
 ### Tasks.js
-- Task logic (Add / Delete / Update)  
-- Toggle completion  
-- Data persistence  
 
----
-
-### Stats.js
-- Generates charts using Chart.js  
-- Handles analytics data  
-
----
+* Firestore CRUD operations for tasks
 
 ### Habit.js
-- Habit logic  
-- Streak calculation  
-- Daily completion tracking  
+
+* Firestore CRUD operations for habits
+* Streak management
+
+### UI.js
+
+* Dynamic rendering
+* DOM updates
+
+### Stats.js
+
+* Analytics generation
+* Chart.js integration
 
 ---
 
 ## 🔁 Data Flow
 
-1. User interacts with UI  
-2. Events handled in Main.js  
-3. Logic processed in Tasks.js / Habit.js  
-4. Data stored in localStorage  
-5. UI updated via UI.js  
+User Action
+
+⬇
+
+UI Events
+
+⬇
+
+Main.js
+
+⬇
+
+Tasks.js / Habit.js
+
+⬇
+
+Firebase Firestore
+
+⬇
+
+UI Update
 
 ---
 
-## 💾 Storage
+## ☁️ Database
 
-- localStorage is used to store:
-  - Tasks  
-  - Habits  
-  - Theme preference  
+### Firestore Collections
 
----
+#### tasks
 
-## 🎯 Design Approach
+* title
+* priority
+* dueDate
+* completed
+* userId
 
-- Modular structure  
-- Separation of concerns  
-- Reusable functions  
-- Clean and maintainable code  
+#### habits
+
+* name
+* streak
+* lastCompleted
+* userId
