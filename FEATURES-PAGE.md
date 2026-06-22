@@ -53,6 +53,9 @@ Users can:
 - Sidebar adapts to screen size  
 - Clean UI across devices  
 
+---
+
+
 ## 🔐 Authentication
 
 - User Registration
