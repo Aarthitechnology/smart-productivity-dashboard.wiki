@@ -52,3 +52,11 @@ Users can:
 - Works on mobile, tablet, desktop  
 - Sidebar adapts to screen size  
 - Clean UI across devices  
+
+🔐 Authentication
+
+User Registration
+User Login
+User Logout
+Protected Dashboard Access
+Persistent Sessions
