@@ -49,3 +49,27 @@ GitHub Pages showing 404 error.
 
 **Solution:**  
 Fixed file naming (`index.html`) and structure.
+
+🔹 Firebase Migration
+
+Problem:
+Project initially used LocalStorage and data was not available across devices.
+
+Solution:
+Migrated tasks and habits to Firebase Firestore with user-specific storage.
+
+🔹 Authentication Protection
+
+Problem:
+Users could directly access dashboard pages without authentication.
+
+Solution:
+Implemented Firebase Authentication state checking using onAuthStateChanged().
+
+🔹 GitHub Pages Deployment
+
+Problem:
+Authentication and Firestore functionality behaved differently after deployment.
+
+Solution:
+Configured Firebase Authorized Domains and updated project deployment settings.
